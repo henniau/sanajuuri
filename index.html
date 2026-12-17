@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="apple-mobile-web-app-title" content="Iskän Sanajuuri">
-<title>Iskän Sanajuuri</title>
+<meta name="apple-mobile-web-app-title" content="Iskän sanajuuri">
+<title>Iskän sanajuuri</title>
 <style>
 :root{--bg:#e8eef1;--ink:#13222b;--mute:#5b6c76;--tile:#fff;--line:#b7c5cd;--solid:#1d5c63;--onsolid:#fff;--hint:#e0a526;--bad:#a8283a;color-scheme:light}
 @media(prefers-color-scheme:dark){:root{--bg:#10191e;--ink:#e6eef1;--mute:#93a5ae;--tile:#1c2a31;--line:#38505b;--solid:#2f8a92;--onsolid:#fff;--hint:#e0a526;--bad:#ff8a98;color-scheme:dark}}
@@ -45,7 +45,7 @@ h1{font:700 28px/1.1 "Iowan Old Style",Georgia,serif;margin:0}
 </head>
 <body>
 <main>
-<header><h1>Sanapyramidi</h1><span id="timer">0:00</span></header>
+<header><h1>Iskän sanajuuri</h1><span id="timer">0:00</span></header>
 <p id="sub"></p>
 <div id="pyr" aria-label="Pyramidi"></div>
 <p id="msg" role="status"></p>
@@ -122,7 +122,7 @@ $('cl').onclick=()=>{slots=[];msg='';bad=false;render()};
 $('h1').onclick=()=>{start();h1=true;s.tips++;save();render()};
 $('h2').onclick=()=>{start();h2=true;s.tips++;save();render()};
 $('share').onclick=async()=>{
-  const t='Sanapyramidi nro '+(pi+1)+'\nAika '+fmt(s.ms)+', vihjeitä '+s.tips;
+  const t='Iskän sanajuuri nro '+(pi+1)+'\nAika '+fmt(s.ms)+', vihjeitä '+s.tips;
   try{if(navigator.share){await navigator.share({text:t});return}
       await navigator.clipboard.writeText(t);$('cp').hidden=false}
   catch(e){$('cp').textContent=t;$('cp').hidden=false}
