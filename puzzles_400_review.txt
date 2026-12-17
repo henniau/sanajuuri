@@ -1,0 +1,402 @@
+Sanapyramidi: 400 pulmaa tarkistettavaksi. Sulkeissa muut hyväksytyt sanat samoilla kirjaimilla.
+
+  1. apu > paku > kaapu > puhkaa > pahkura > kipuraha
+  2. lev > levä > vielä (lievä) > lipevä > piilevä > voileipä
+  3. sei (ies) > vesi > ilves > sively > villeys > lasilevy
+  4. utu > tutu > tutua > uuttaa > tuupata > puputtaa
+  5. maa > kama > maksa > maksaa > kasauma > maatuska
+  6. lie (lei) > keli > leski > liuske (sekuli/lisuke) > muskeli > lukumies (miesluku)
+  7. ala > lata > latta > laatta > lautata > sulattaa
+  8. tae > tela > aleta > pelata > palaute > pupeltaa
+  9. ura > naru > raanu > nauraa > naaraus > vaarnaus
+ 10. imu > misu > mutsi > istuma > mumista > trimmaus
+ 11. tau > taju > tuija > tulija > lujasti > tulisija
+ 12. ysi > sysi > sysiä > ryssiä > kyssäri > kärsimys
+ 13. dia > aids > stadi > standi > sadetin > desantti
+ 14. lev > levä > elävä > levätä > lentävä > leventää
+ 15. ysi > syli > lysti > yliset > litteys > kiltteys
+ 16. ote > etoa > teloa > otella > tolalle > luotella
+ 17. pai > pita > paita > impata > taimpaa > taimpana
+ 18. tii > tili (liti) > iltti > siltti (tilsit) > tilitys > tilkitys (kilttiys)
+ 19. tee > tele > liete > levite > lievetä > vietellä (leveälti)
+ 20. voi (ovi) > vino > kovin > kvinoa > kovasin (vinokas) > avokäsin
+ 21. yty > typy > pysty > pystyä > pystyvä > pätevyys
+ 22. oma > uoma > luoma > lumota > loimuta > muotiala
+ 23. tau > tanu > kunta > nukata > naukata > nukahtaa (kauhtana)
+ 24. ien > aine > piena (paine) > paneli > penaali > alipaine
+ 25. kai > aika > aikoa > kaavio > aavikko > haavikko
+ 26. ikä > iskä (käsi) > särki > kyrsiä (ryskiä/kysäri) > rykäisy > järkisyy
+ 27. iva > uiva > vaisu > vilaus > luiseva > vesialue (aluevesi)
+ 28. koi > hoki (kiho/khoi) > hokki > kiihko > inhokki > ikihonka
+ 29. itä (täi) > täti > tietä > tietää > keittää > kivettää
+ 30. pai > pita > paita > pilata > platina > altapäin
+ 31. hie > hevi > häive > hävite > hirvetä > vihertää (värehtiä)
+ 32. tie > teli > ylite > yliset > säilyte (liestyä/säteily) > äitelyys (yleistyä)
+ 33. ape > apea > paeta > pelata > lempata > mupeltaa
+ 34. avo > savo > vasoa > vastoa > savotta > vastaote
+ 35. ikä > mäki > mäski > mäiske (iskemä) > imeksiä (ikämies) > miesväki
+ 36. avu > uiva > vaisu > vasuri > virtaus > vierusta
+ 37. oma > mato > masto > maasto (samota) > maasota > saamaton
+ 38. pai > pian > pinna > napina > pannari > arpaonni
+ 39. imu > misu > mutsi > muisti > autismi > huimasti
+ 40. utu > tutu > tutua > tuutua > suuttua > tuuttaus (tutustua)
+ 41. evä > levä > vielä (lievä) > viileä > viiletä > lievästi
+ 42. aho > taho > hiota > himota > ihomato > omahoito
+ 43. isä > sitä > täysi > idätys > edistyä > täydesti
+ 44. uni > nuti > ainut > nainut > tunnari > rinnusta
+ 45. isä > sitä > pätsi > pistää > säpistä > näpsästi
+ 46. rae > kare > rekka > karike > rekkari > krakkeri
+ 47. iva > viha > haavi > vihata (vahtia) > hiivata > vaihtari
+ 48. ota > auto > uhota > johtua > hajuton > huojunta
+ 49. ale > tela > palte > pelata > lempata > peltomaa
+ 50. sää > sälä > lätsä > älistä (lisätä) > lätistä > selittää
+ 51. ori > airo > koira > kiramo > makroni > kuormain
+ 52. ura > taru > rauta > rutata > tuurata > urputtaa
+ 53. pii > piri > priki > pikari > parikki > piirakka
+ 54. ula > latu > liuta > tulija > lujasti > julmasti
+ 55. iso > osio > soosi > suosio > osoitus > suonisto
+ 56. isi > ismi > missi > siimes > sisempi > premissi
+ 57. kii > riki (kiri) > rikki (irkki) > trikki > tikkuri > kotikuri
+ 58. asu > ussa > tassu > tasaus > suistaa > supistaa
+ 59. tie > teli > lehti > lehtiä > helistä > lisäehto
+ 60. leu > lues > lepsu > pesula > lepatus > tappelus
+ 61. tau > tanu > nauta > munata > muuntaa > muuntaja
+ 62. imu > misu > silmu > ilmaus > kalsium > ilmaisku
+ 63. ale > lape > palle > pallea (paella) > palella > lerpalla
+ 64. out > auto > tauko (kutoa) > toukka > koukuta > ukkoutua
+ 65. pai > pita > paita > sipata > pissata > sipaista (pistaasi)
+ 66. tae > aate > maate > sameta > samaten (smetana) > somentaa
+ 67. iso > siro (orsi) > sorvi > versio > revisio > orsivesi
+ 68. suu > suku > kutsu > tuisku > sukitus > suitsuke
+ 69. ani > aino > roina > sorina > sironta > rintaosa
+ 70. itä (täi) > täti > nätti > tytinä > pinttyä > pitentyä
+ 71. ujo > koju > joiku > joikua > joikaus > juoksija
+ 72. ani > aino > ansio (oinas) > solina > salonki > molskina
+ 73. sää > sälä > lätsä > älistä (lisätä) > lätistä > lytistää
+ 74. ori > airo > raivo (arvio) > vieroa > vaivero > veriarvo
+ 75. ien > ensi > sinne (ensin) > senkin > kusinen > sukuinen (kuusinen)
+ 76. suu > uusi > uusia > uniasu > ihanuus > hihansuu
+ 77. rae > kare > rekka > terkka > katkera > karateka
+ 78. isä > säie > etsiä (sietä) > setviä (etsivä) > sievetä > etevästi
+ 79. iva > ravi (vari) > vaari > saivar > saivare > versaali
+ 80. ase > sake > askel > laskea (kalsea) > salskea > lapsekas
+ 81. suo > usko > uskoa > mokaus > omaksua > osamaksu (moussaka)
+ 82. hai > sahi > sahti > haista > pahasti > hipaista
+ 83. yhä > hynä > höynä > nöyhtä > hävytön > häntävyö
+ 84. tae > etoa > noeta > hoenta > hienota > hintaero (hieronta)
+ 85. vuo > vosu > vuosi (souvi) > ovisuu > loivuus > sivutulo
+ 86. ale > hela > kahle > kaheli > leuhkia > huiskale
+ 87. äly > säly > löysä > työläs > lisätyö > löysästi
+ 88. uni > ainu > munia > murina > murkina > nurmikka
+ 89. ota > aito > patio > partio > atropia > aaprotti (ripottaa)
+ 90. ane > akne > kanne > kannel > linnake > likainen
+ 91. äly > säly > läksy > sylkeä > säilyke > kyselijä
+ 92. isi > iisi > viisi > tiivis > sviitti > statiivi
+ 93. ota > auto > autio > liuota > autoilu > avotuuli
+ 94. etu > setu > luste > sulute > lumetus > turmelus
+ 95. emi > meri > sermi > sumeri > summeri > merisumu
+ 96. etu > setu > luste > sulute > uistelu > sielutus
+ 97. suu > suku > kutsu > tuoksu > uskottu > kotoutus
+ 98. imu > misu > silmu > ilmaus > ilmaisu (liimaus/ilmiasu) > mieluisa (siemailu)
+ 99. ote > etoa > teloa > elanto > tuonela > luonteva
+100. hai > ahti (thai) > lahti > haltia (hilata) > hallita > lihatila
+101. olo > nolo > eloon > eloton (olento/ontelo) > peloton > poljento
+102. isi > sini > nisti > aistin > insatsi > natsismi
+103. isi > sini > nisti > sintti > sinetti > tienesti
+104. tau > taru > ultra > laturi > laituri > rituaali
+105. ien > enin > rinne > kinner > arkinen (karinen) > skanneri
+106. äly > säly > läksy > sylkeä > kysellä > kylläste
+107. itä (täi) > täti > tietä > tietää > liettää > levittää (livettää)
+108. itä (täi) > täti > tietä > tietää > tietäjä > viettäjä
+109. imu > misu > mutsi > istuma > mumista > kummasti
+110. maa > mana > naama > panama > painama > alimpana
+111. kuu > suku > kutsu > tuoksu > kulotus > kuoletus
+112. tii > tili (liti) > tilli > tvilli > villitä > välitila
+113. ien > enin > rinne > kinner > arkinen (karinen) > kurainen
+114. puu > pusu > hupsu > pahuus > halpuus > pulahdus
+115. ase > vesa > vaste > stevia > vetoisa > vetoaisa
+116. asu > osua > uskoa > ruoska > rusokas > kuorsaus
+117. ilo > kilo (loki/olki) > lokki > loikko > kolikko > olkiukko
+118. ura > aura > rauta > aurata > kaartua > katurata
+119. pii > piki > priki > pikari > kippari > kirppari
+120. maa > mana > mania > manila > manilla > ilmanala (manailla)
+121. pii > pipi > lippi > liippa (piplia) > papilli > pilipali
+122. pii > piki > piika > piiska > kipaisu > piukasti
+123. ori > airo > risoa > koiras > sorkkia > soraikko
+124. asu > ussa > aussi > suosia > soimaus > omaisuus
+125. kai > auki > kitua > kutiaa > kuivata > vikautua
+126. ura > taru > ratsu > turska > turskua > raksutus
+127. kii > piki > priki > pikari > parikki > piikkari
+128. imu > misu > silmu > ilmaus > kalsium > kimallus
+129. avo > nova > vuona > avuton > ulvonta (luvaton) > hulvaton
+130. ori > airo > risoa > koiras > sorkkia > karsikko
+131. oma > mato > masto > maasto (samota) > soimata (omistaa) > omistaja
+132. ota > auto > autio > koitua > kaiuton > ruokinta (kuorinta)
+133. iso > tosi > sieto > toiste (tosite) > tietous > tiedotus
+134. sää > sälä > lätsä > älistä (lisätä) > ylistää > ällistyä (täysillä)
+135. kuu > kutu > kuttu > kuutti > akuutti > tikapuut
+136. asu > asua > astua > autuas > taajuus > hajautus (jauhatus)
+137. isi > sini > nisti > sintti > toistin > osittain (tasoitin)
+138. apu > paku > kaapu > purkaa (parkua) > parkuna > napakoru
+139. suu > suku > kutsu > tuisku > kuritus > ruiskute
+140. luu > luku (kulu) > kulku > laukku > sukkula > liukkaus
+141. aho > taho > haota > haasto > rahasto > sorahtaa
+142. koi > okei > koite > lektio (kielto) > tulikoe > kotialue
+143. aho > taho > hiota > hoitaa > hiottaa (ohittaa) > himottaa
+144. opo > polo > pooli (polio) > luopio > puoliso > puolisko
+145. säe (äes) > setä > estyä > äestys > selätys > pelästys
+146. koi > okei > koite > lektio (kielto) > tulikoe > tekolumi
+147. syy > rysy > rysty > tyräys > räpytys > räpsytys
+148. suu > pusu > hupsu > pahuus > halpuus > puhallus
+149. maa > maar > rampa > paarma > rampata > krampata
+150. etu > setu > muste > mauste (sumeta) > sammute > mustelma
+151. ura > aura > rauta > raueta > raatelu > kaartelu
+152. aho > hako > lahko (halko) > lohkoa > koholla > alkoholi (kohoilla)
+153. isä > säie > sileä > siellä (esillä) > sivellä > selvillä
+154. koe > kero > kiero > kreoli > ronkeli > kronkeli
+155. voi (ovi) > vino > vieno > voinen > lovinen > leivonen
+156. hai > sahi > lihas > shaali > lihakas > halkaisu
+157. kat (atk) > taka > taksa > kasata (sakata/kastaa) > vaskata > kasvanta
+158. aho > hosa > ohjas > ohjaus > hajotus > johdatus
+159. emi > meri > reima > mairea > armeija > meriraja
+160. etu > setu > sueta > kateus > souketa > sotkeuma
+161. eno > neon > tonne > tuonne (uneton) > kutonen > kuutonen
+162. maa > lama > laama > alamaa > maapala > aamupala
+163. ala > lata > lanta > nolata > ulontaa > tuollaan
+164. sen > ensi > seinä > käsine > selkäin > läskinen
+165. iva > alvi > laiva (vaali) > vaalia > laivata > valittaa
+166. apu > paku > kaapu > pukata (kupata) > paksuta (kapusta) > pakastua
+167. puu > pusu > hupsu > pahuus > sahapuu > puuhakas
+168. kuu > uhku > uhkua (kauhu) > uhkaus > haaskuu > haukkaus
+169. ula > aula > kaula > kapula > puklata > palokatu
+170. eri > reki (rike) > reksi > kireys > kieryys > ryiskely
+171. tie > teli > letti > tulite > ruletti > tuliterä
+172. ase > sake > sekka > kalske > sukkela > hakkelus
+173. ero > kero > kiero > rektio (kierto) > kertoin > kretonki
+174. iso > pois > sopia > paksoi > paiskoa > painokas
+175. itä (täi) > täti > tietä > tietää > keittää > itkettää
+176. ota > mato > masto > maasto (samota) > soimata (omistaa) > ilmasota (tislaamo)
+177. ien > enin > sinne (ensin) > isonen (soinen) > isoinen > siloinen
+178. suu > sumu > suomu > muutos > romutus > murjotus
+179. sää > ässä > tässä > sysätä > räystäs > syrjästä
+180. suo > osua > uskoa > nuoska > lankous (lonksua) > kloonaus
+181. koi > okei > keiso > esikko > etsikko > seitikko
+182. ale > tela > tesla > lasite > pilates > tasapeli
+183. oka > oksa > kasvo > uskova > kuvasto > kasvusto
+184. ane > neva > vanne > vainen > ravinne > varainen
+185. ape > lape > palle > pullea > puhella > puuhella (hellapuu)
+186. erä > väre > vireä (rievä) > näveri > värinen > neonväri
+187. ala > kala > lakea > kelata > telakka > katkelma
+188. apu > rapu > rapsu > rapeus > perkaus > pureksia
+189. sää > särä > sääri > äristä > täristä (rätistä) > täristää
+190. ase > sake > veska > viekas > vastike > vetskari
+191. äly > säly > tylsä > työläs > ällötys > syötellä
+192. avu > uiva > vaisu > vilaus > valmius > ilmavuus
+193. tii > irti > riite > reitti > inertti > erittäin
+194. erä > terä > eritä > keritä (kiretä) > kiertää > kivertää
+195. ilo > alio > alkio > laakio > lakiosa > isojalka
+196. tii > irti > risti > riista (itsari/raitis) > litsari > lakritsi
+197. apu > papu > lappu > ulappa > nappula > lurppaan
+198. ilo > alio > alkio > koulia > rakoilu > rukoilla
+199. isä > nisä > näsiä > isäntä > niistää (siintää) > nipistää
+200. puu > pusu > pusku > puuska > puukasa (paukaus) > kaaputus
+201. ane > neva > vanne > vainen > savinen > visainen
+202. uni > nuti > tuoni > tunkio > kukinto > krutonki
+203. ilo > liro > liero > kreoli > luikero (koreilu) > kieroilu
+204. apu > puna > punta > punata > purnata > raaputin
+205. ori > airo > koira > koiras > irvokas > varoiksi
+206. tae > etoa > toeta > ometta > toteama > somettaa
+207. tau > tanu > ontua > noitua > toutain (tointua) > intoutua
+208. iso > tosi > tosio > otsoni > osoitin > kotoisin
+209. isi > idis > stidi > deisti > tensidi > stipendi
+210. iso > osio > tosio > koitos > kosolti > kolkosti
+211. ala > aula > sulaa > lausua > naulaus (saluuna) > lausunta
+212. koe > okei > koite > keitto > koketti > tekoitku
+213. kuu > kutu > takuu > kutsua (kautsu) > nakutus (nutukas) > nuuskata
+214. out > auto > autio > aitous > toistua > suojatti
+215. out > auto > autio > aitous > soistua > suotuisa
+216. utu > hutu > huuti > hiutua > hauturi > uhriutua
+217. etu > setu > sueta > edusta > edustaa > edustaja
+218. sää > mäsä > särmä > rämäys > määräys > päärmäys
+219. kat (atk) > taka > taksa > kostaa (katsoa) > takaosa > sakottaa
+220. avo > savo > valos > vuolas > voisula > aivosolu
+221. ala > kala > kalsa > skaala > kalaisa (kalaasi/sakaali) > kaljaasi
+222. ase > vesa > veska > viekas > veskari > kuravesi
+223. vuo > auvo > vuota > vuotaa > vuorata > vetoaura
+224. pai > pian > pinna > napina > aapinen > painanne
+225. tau > tuta > tutka > tutkia > kuitata (tiukata/tuikata) > kaiuttaa
+226. kii > kivi > viski > kiivas > kiivaus > vinkaisu
+227. ane > neva > vanne > vainen > savinen > vaiennus (savuinen/usvainen)
+228. pai > pita > paita > sipata > pissata > pesaista
+229. koi > koti (toki) > kiito > kotiin > kationi > kainosti
+230. koe > okei > keino > ketoni (koetin) > tiekone > tekoaine (ketoaine)
+231. ero > kero > korea > nokare > nerokas > nuorekas
+232. ane > aine > laine (alien) > alinen (lainen) > tilanne (iltanen) > iltainen
+233. tie > ties > seiti > kiesit > siitake > oikeasti
+234. emu > remu > riemu > sumeri > remuisa (maireus) > merialus
+235. avu > kuva > kaivu (kuiva) > kuivua (kaivuu) > kuivaus > sivumaku
+236. kai > aika > laaki (kaali) > liikaa > liikata (kiilata) > liiskata
+237. out > rotu (turo) > ruoti > ruotsi (soturi) > ruoisto > roolitus
+238. säe (äes) > setä > estää > äestää > säestää > säestäjä
+239. erä > perä (päre) > rypeä > pyöreä > pyöretä > pyörätie
+240. eri > ripe > pieru (riepu) > pesuri > purseri > puserrin
+241. ale > tela > teloa > elanto > melonta > notkelma
+242. eno > neon > kenno > ksenon > onneksi > kosminen
+243. tae > aate > taeta > etsata > sentata > senaatti
+244. hai > sahi > hauis (haisu) > huiska (kihaus) > suihkia (huiskia/hiiskua) > hiiskaus
+245. ien > enin > ineen > eniten (etinen) > nenetsi > sateinen
+246. lie (lei) > keli > leski > vilske > viskely > vikellys
+247. koi > okei > oikea > kietoa > komitea > kietouma
+248. out > auto > autio > aitous > toistua > sirottua
+249. lev > levä > vielä (lievä) > väline > levintä > leivätön
+250. ikä > mäki > mäski > mäiske (iskemä) > imeksiä (ikämies) > mäkimies
+251. sää > säkä > äiskä (iäkäs) > äyskiä > käväisy > käyvästi
+252. pai > apsi (aspi) > paasi > apassi > passari > pessaari
+253. tii > irti > riite > reitti > tieturi > piruetti
+254. avu > uiva > vaisu > vilaus > vislaus > savulasi
+255. suo > sumo > museo > olemus > emulsio > sormeilu
+256. kyy > kyty > rytky > rytkyä > räkytys (kärytys) > köyrystä
+257. maa > maar > armas > armias > marista > santarmi
+258. sen > ensi > sinne (ensin) > tennis > nenetsi > seitonen (estoinen)
+259. suo > sumo > solmu > mullos > mollaus > molluska
+260. pii > pili > kilpi > pilkki > pilkkiä > pilkkijä
+261. ase > sake > sekka > seikka > kastike (eksakti) > asetakki
+262. iso > tosi > tosin (intos) > sontia > monasti > solminta
+263. ane > akne > ankea > kaarne > ranketa > rakentaa (nakertaa)
+264. aho > taho > haota > haasto > tahokas (hoksata) > kosahtaa
+265. ero > oire > kiero > riekko > korvike > verrokki
+266. ula > alus (sula) > suula > luudas > ulahdus > mulahdus
+267. leu > lues > selus > selaus > kalseus > sielukas (leiskaus)
+268. imu > misu > suomi > suomia > aikomus > poimukas
+269. suo > sumo > suomi > muisto > omistus > somistus
+270. maa > kama > mukaa > maukua > kuusama > kamaluus (maasulku)
+271. yhä > yhtä > yhtyä > ryhtyä > höyrytä (röyhytä) > työryhmä (ryhmätyö)
+272. ikä > mäki > käämi > mäikyä > mäiskyä > mäiskäys
+273. hie > hile > helpi > hepuli > puhveli > välipuhe
+274. kai > aika > kaari (kaira) > raikaa > raaskia > raidakas
+275. eri > veri (vire) > virne > irveen > verinen > veroinen
+276. tau > tanu > nauta > munata > muuntaa > antaumus
+277. ala > lata > lanta > latina > linjata > jalantie
+278. aie > aine > aines > seitan (asetin) > retsina > senturia
+279. ura > taru > rauta > antura > purnata > punertaa
+280. oka > oksa > kaaso (kaaos) > kostaa (katsoa) > koostaa > aakkosto
+281. avo > savo > valos > vuolas > holvaus > savulohi
+282. koi > kiro (kori) > rikko (rokki) > roikko > ruoikko > nuorikko
+283. rae > kare > rekka > karike > keskari > rikkaäes
+284. ale > tela > laite > lasite > pilates > pastelli
+285. äly > säly > tylsä > työläs > lisätyö > löyhästi
+286. ula > aula > kaula > kaulia > kaulain > alkuaine
+287. äly > säly > löysä > työläs > löysätä > väylästö
+288. oka > hako > kuoha > kohuta > kuohuta > touhukas (kohautus/haukotus)
+289. emu > mesu > sumea > mauste (sumeta) > tahmeus > mehustaa
+290. ysi > syli > lysti > yliset > litteys > selittyä
+291. iva > uiva > vaisu > vilaus > voisula > suovilla (oivallus)
+292. rae > kare > rekka > karike > vekkari > kveekari
+293. tiu (itu) > tipu > putti > pultti > pilttuu > pottuilu
+294. äly > säly > läksy > älykäs > läiskyä > äksyillä
+295. eri > reti > tiera > pateri > terapia > adapteri
+296. ilo > alio > alkio > kallio > illakko (allikko) > kokoilla
+297. pii > piri > piiru > riipus > piisiru > piiskuri
+298. yhä > yhtä > yhäti > hytinä > hälytin > hyljintä
+299. hai > sahi > sahti > haista > nahista > ahnaasti
+300. oka > oksa > moska > kaamos > makoisa > aksiooma
+301. emu > mesu > sumea > makeus > karmeus > merkkaus
+302. avo > valo > kalvo > alkovi > kovilla > vakoilla
+303. tii > irti > risti > riista (itsari/raitis) > litsari > realisti (listeria)
+304. ori > airo > koira > korina (oranki) > konnari > rannikko
+305. lev > levä > elävä > levätä > lentävä > niveltää
+306. syy > rysy > rysty > tyräys > räpytys > rypistyä
+307. tie > ties > tessi > seistä (sisetä) > itsekäs > säkeistö
+308. ote > etoa > noeta > elanto > etanoli > lannoite
+309. utu > tutu > tutua > uuttaa > tuunata (nuutata) > nukuttaa
+310. asu > asua > sauna > manaus > munakas > murskana
+311. syy > syys > syksy > syöksy > syöksyä > köykyssä
+312. emu > menu > uumen > ruumen > numerus > rumennus (murennus)
+313. asu > nasu (anus) > aunus > suunta (tuusan) > tuunaus > suuntaus
+314. avo > arvo > korva > karvoa > korvata > kotivara
+315. ilo > alio > aioli > loisia > lasiovi > siivolla
+316. yty > tyly > yltyä > löytyä > lyöttyä > pölyttyä
+317. itä (täi) > täti > tietä > tietää > tietäjä > keittäjä
+318. ura > aura > kaura > karjua > purkaja > kipuraja
+319. eri > reki (rike) > reksi > kreisi > periksi > ripeksiä
+320. ane > akne > enkka > penkka > penikka > petankki
+321. olo > olio > pooli (polio) > luopio > puoliso > osapuoli
+322. ero > kero > korea > korkea (erakko) > kokkare > kermakko
+323. lie (lei) > keli > kilke > lenkki > nikkeli > leikkain (neilikka)
+324. tie > ties > seita > asetti > kasetti (saketti) > tekstari
+325. emu > remu > riemu > sumeri > metsuri > emeritus
+326. hie > heti > hetki > haitek > haketin > kiehunta
+327. yty > tyly > yltyä > löytyä > lyöttyä > lyöttymä
+328. isä > sitä > etsiä (sietä) > sietää (iestää) > edistää > edistäjä
+329. aie > aine > riena > retina (arenti) > tennari > intranet
+330. kuu > urku (kuru) > kuura > kruuna (nurkua/kuurna) > karkuun > purnukka
+331. koe > okei > kiero > pokeri > kopteri > projekti
+332. ien > enin > ineen > eniten (etinen) > eteinen > eettinen
+333. yhä > ähky > ähkyä > kyhätä > tähkylä > häkeltyä
+334. itä (täi) > täti > tietä > tietää > liettää > iljettää
+335. ase > sake > askel > askele > lauseke > haeskelu
+336. ala > lata > alati (laita/liata) > italia > liimata > ilmatila
+337. ale > tela > aleta > relata > raatelu > arastelu
+338. kat (atk) > taka > tanka (kanta) > kantaa (nakata) > jankata (kantaja) > kastanja
+339. kai > aika > aikoa > laakio > vokaali > laakaovi
+340. koe > kone > kenno > ksenon > onnekas > lennokas
+341. kuu > suku > kuusi > tuisku > taikuus > kuumasti
+342. hai > ihka > hanki > kahina > hinkata > hankinta
+343. duo > doku > kudos > dokaus > pudokas > kopahdus
+344. hai > hali (hila/liha) > hauli > hillua > halailu > hapuilla
+345. syy > syys > syksy > äksyys (sykäys) > yskäisy > kätisyys
+346. out > outo > luoto > luonto > tuloton > tolkuton
+347. aho > hioa > hiota > himota > ihomato > kihomato
+348. puu > pulu > paluu > kupula > ulpukka > pikaluku
+349. ani > aino > noita (nitoa) > oionta > toonika > onkimato
+350. ota > auto > vuota > vuotaa > huovata > autovaha
+351. suo > osua > suopa > kopaus (upokas) > sopukka > poukkaus
+352. tae > etoa > noeta > hoenta > ohentua > nauhoite
+353. uni > nuti > input > puntis > nipotus > painotus
+354. eri > reti > setri > eritys > lysteri > siirtely (risteily/leiritys)
+355. iva > uiva > vaisu > vasuri > vieraus (reivaus) > merisavu
+356. isi > siis > vissi > viisas > viisaus > sivuasia
+357. luu > luku (kulu) > kulku > loukku > lokakuu > ulkokuva
+358. ota > etoa > keota > kietoa > reaktio > oktaedri
+359. iva > ravi (vari) > vaari > kraavi > virkata > kravatti
+360. koe > okei > keiso > esikko > vesikko > vesaikko
+361. rae > kare > rekka > karike > rekkari > markkeri
+362. ula > latu > multa > lumota > loimuta > lumisota
+363. kai > aika > kaari (kaira) > raikaa > raaskia > kasuaari
+364. ani > aina > taain > etaani > tienata > kantatie
+365. kii > ilki (kili) > kiilu > kiilua > kisailu (kiilaus/sikailu) > kieliasu
+366. vuo > auvo > rouva > survoa > vuoraus > eroavuus
+367. luu > luku (kulu) > kulku > laukku > kukkula > kuulakka
+368. asu > asua > sauna > naksua > narskua > rankkaus (narkkaus)
+369. ilo > alio > aioli > loisia > lasiovi > vilpoisa
+370. ula > aula > lauha > haluta > ulahtaa (haaltua) > tuhlaaja
+371. oma > armo > jorma > marjoa > maaorja > tarjoama
+372. suu > pusu > puosu > kuopus > poikuus > suoputki
+373. ani > pian > apina (ipana) > painaa > painava > paviaani
+374. ori > airo > roina > sorina > morsian > romanssi
+375. ysi > sysi > sysiä > ryssiä > kyssäri > räiskäys
+376. apu > puna > napsu > punaus > pasuuna > pakanuus
+377. tae > tela > tesla > lasite > ilmaste > valmiste
+378. yhä > yhtä > yhtyä > hyytyä > syyhytä > hälyytys
+379. eno > neon > kenno > ksenon > onneksi > toksinen
+380. aie > aine > laine (alien) > alinen (lainen) > tilanne (iltanen) > englanti
+381. tie > ties > seita > maitse > ilmaste > maistelu
+382. ysi > sysi > sysiä > lisäys > silmäys > mässäily
+383. koe > okei > koite > keitto > koketti > kroketti
+384. ani > aina > taain > kinata > kinkata > kantikas
+385. out > auto > tuoja > joutaa > joustaa (suojata/soutaja) > jalostua
+386. ula > alun > ulina > kaulin > nakuilu > lukuaine
+387. isä > sitä > siitä > äkisti > kilistä > ilkeästi
+388. tii > tili (liti) > iltti > siltti (tilsit) > tilitys > litistys (stylisti)
+389. ani > aina > mania > nikama > kamiina > kimnaasi
+390. olo > kolo (look) > luoko (kuolo) > loukko > solukko > pluskoko
+391. kuu > kutu > kutsu > tuisku > tuikeus > keikutus
+392. uni > ainu > ainut > noitua > kaiuton > kinostua (tuoksina)
+393. utu > tuju > sujut > juusto > pujotus > poijutus
+394. utu > tutu > tutua > tuutia > akuutti > uikuttaa
+395. etu > setu > luste > sulute > suutelo (soutelu/leutous) > ujostelu
+396. kai > aika > pikaa > pakari > parakki (pakkari) > hiprakka
+397. utu > mutu > tuuma > murtua > struuma > murustua
+398. avo > auvo > vuota > vuotaa > vuorata > vuokrata
+399. kat (atk) > taka > taksa > tatska > tiskata > tarkasti
+400. etu > setu > sueta > kateus > seukata (kaasute) > sekautua (sakeutua)
